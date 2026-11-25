@@ -22,7 +22,12 @@ public abstract class AllPortalTracksHMixin {
             ResourceKey<Level> original,
             ServerLevel level
     ) {
-        return DimensionLinkCompat.getWorldOverworld(level, original);
+        ResourceKey<Level> levelKeyB = DimensionLinkCompat.getWorldOverworld(level, original);
+        if (level.getServer().getLevel(levelKeyB) != null) {
+            return levelKeyB;
+        }
+
+        return original;
     }
 
     @ModifyExpressionValue(
@@ -36,6 +41,11 @@ public abstract class AllPortalTracksHMixin {
             ResourceKey<Level> original,
             ServerLevel level
     ) {
-        return DimensionLinkCompat.getWorldTheNether(level, original);
+        ResourceKey<Level> levelKeyB = DimensionLinkCompat.getWorldTheNether(level, original);
+        if (level.getServer().getLevel(levelKeyB) != null) {
+            return levelKeyB;
+        }
+
+        return original;
     }
 }
