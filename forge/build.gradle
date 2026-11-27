@@ -51,6 +51,7 @@ dependencies {
     modCompileOnly("dev.engine-room.flywheel:flywheel-forge-api-${minecraft_version}:${flywheel_forge_version}")
     modRuntimeOnly("dev.engine-room.flywheel:flywheel-forge-${minecraft_version}:${flywheel_forge_version}")
     modImplementation("com.tterrag.registrate:Registrate:${registrate_forge_version}")
+    modImplementation("maven.modrinth:immersive-portals-neoforge:$rootProject.immersiveportals_forge_version")
 }
 
 processResources {

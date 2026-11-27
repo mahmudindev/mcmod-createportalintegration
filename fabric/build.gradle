@@ -69,6 +69,8 @@ dependencies {
     modApi("fuzs.forgeconfigapiport:forgeconfigapiport-fabric:$forgeconfigapiport_fabric_version")
     modImplementation("io.github.tropheusj:milk-lib:$milklib_fabric_version")
     modImplementation("com.jamieswhiteshirt:reach-entity-attributes:$reachentityattributes_fabric_version")
+    modImplementation("com.github.iPortalTeam.ImmersivePortalsMod:build:$rootProject.immersiveportals_fabric_version")
+    modImplementation("com.github.iPortalTeam.ImmersivePortalsMod:imm_ptl_core:$rootProject.immersiveportals_fabric_version")
 }
 
 processResources {
