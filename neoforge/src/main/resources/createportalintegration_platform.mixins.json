@@ -4,12 +4,18 @@
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
   "client": [
+    "compat.immersive_portals.client.NeoForgeClientPayloadHandlerMixin"
   ],
   "mixins": [
     "EntityHMixin",
     "EntityMixin",
     "OrientedContraptionEntityMixin",
     "compat.dimensionlink.AllPortalTracksHMixin",
+    "compat.immersive_portals.AbstractContraptionEntityMixin",
+    "compat.immersive_portals.CarriageContraptionEntityMixin",
+    "compat.immersive_portals.DimensionalCarriageEntityMixin",
+    "compat.immersive_portals.PortalMixin",
+    "compat.immersive_portals.TrackBlockMixin",
     "compat.worldportal.AllPortalTracksLMixin"
   ],
   "injectors": {

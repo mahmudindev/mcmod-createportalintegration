@@ -32,6 +32,19 @@ subprojects {
 
         flatDir { dirs("mods") }
 
+        exclusiveContent {
+            forRepository {
+                maven {
+                    name = "Modrinth"
+                    url = "https://api.modrinth.com/maven"
+                }
+            }
+
+            filter {
+                includeGroup "maven.modrinth"
+            }
+        }
+
         maven { url = "https://maven.createmod.net" }
     }
 

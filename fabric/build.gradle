@@ -46,6 +46,7 @@ dependencies {
     modImplementation("com.tterrag.registrate_fabric:Registrate:${registrate_fabric_version}")
     modApi("fuzs.forgeconfigapiport:forgeconfigapiport-fabric:$forgeconfigapiport_fabric_version")
     modImplementation("io.github.tropheusj:milk-lib:$milklib_fabric_version")
+    modImplementation("maven.modrinth:immersiveportals:$rootProject.immersiveportals_fabric_version")
 }
 
 processResources {
