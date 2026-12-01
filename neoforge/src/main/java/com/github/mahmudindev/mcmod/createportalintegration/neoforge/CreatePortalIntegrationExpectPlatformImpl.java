@@ -4,7 +4,7 @@ import net.neoforged.fml.loading.LoadingModList;
 
 public class CreatePortalIntegrationExpectPlatformImpl {
     public static String getPlatformId() {
-        return "forge";
+        return "neoforge";
     }
 
     public static boolean isModLoaded(String id) {

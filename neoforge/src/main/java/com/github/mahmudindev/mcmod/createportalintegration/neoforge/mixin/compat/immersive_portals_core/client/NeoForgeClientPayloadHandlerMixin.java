@@ -1,4 +1,4 @@
-package com.github.mahmudindev.mcmod.createportalintegration.neoforge.mixin.compat.immersive_portals.client;
+package com.github.mahmudindev.mcmod.createportalintegration.neoforge.mixin.compat.immersive_portals_core.client;
 
 import com.llamalad7.mixinextras.injector.ModifyReceiver;
 import net.minecraft.client.multiplayer.ClientPacketListener;

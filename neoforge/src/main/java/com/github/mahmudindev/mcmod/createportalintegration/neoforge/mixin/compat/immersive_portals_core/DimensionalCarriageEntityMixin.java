@@ -1,4 +1,4 @@
-package com.github.mahmudindev.mcmod.createportalintegration.neoforge.mixin.compat.immersive_portals;
+package com.github.mahmudindev.mcmod.createportalintegration.neoforge.mixin.compat.immersive_portals_core;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;

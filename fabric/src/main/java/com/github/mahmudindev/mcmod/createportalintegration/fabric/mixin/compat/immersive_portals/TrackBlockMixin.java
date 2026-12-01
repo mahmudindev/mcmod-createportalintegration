@@ -1,4 +1,4 @@
-package com.github.mahmudindev.mcmod.createportalintegration.neoforge.mixin.compat.immersive_portals;
+package com.github.mahmudindev.mcmod.createportalintegration.fabric.mixin.compat.immersive_portals;
 
 import com.github.mahmudindev.mcmod.createportalintegration.CreatePortalIntegration;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;

@@ -1,4 +1,4 @@
-package com.github.mahmudindev.mcmod.createportalintegration.neoforge.mixin.compat.immersive_portals;
+package com.github.mahmudindev.mcmod.createportalintegration.fabric.mixin.compat.immersive_portals;
 
 import com.simibubi.create.content.trains.entity.CarriageContraptionEntity;
 import net.minecraft.world.entity.Entity;
